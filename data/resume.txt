@@ -1,0 +1,99 @@
+Resume Summary
+
+Name: Nitheesh S
+Location: Mysore, Karnataka, India
+Role: Senior Software Engineer
+Experience: 4+ years
+
+Professional Summary
+
+Nitheesh S is a Senior Software Engineer with over four years of experience building scalable and secure healthcare applications.
+He specializes in frontend development using Angular (versions 14 to 19) and has solid backend experience using .NET Web APIs.
+He has strong experience with Single Page Application architecture, RESTful APIs, and secure authentication using Auth0 with Role-Based Access Control.
+He is known for taking ownership of complex features and delivering them end-to-end in Agile environments.
+He is Microsoft Certified in Azure Fundamentals and Azure AI Fundamentals.
+
+Technical Skills
+
+Languages:
+- C#
+
+Frontend:
+- Angular (v14 to v19)
+- TypeScript
+- RxJS
+- NgRx
+- HTML
+- CSS
+- Angular Material
+- Kendo UI
+- NgBootstrap
+
+Backend:
+- .NET Core
+- .NET Web API
+- REST APIs
+- Hangfire (background job processing)
+
+Authentication and Security:
+- Auth0
+- Role-Based Access Control (RBAC)
+- JSON Web Tokens (JWT)
+
+Databases:
+- SQL Server
+- MySQL
+
+Testing:
+- Jasmine
+- Karma
+- Jest
+- xUnit
+
+CI/CD and Tools:
+- Jenkins
+- Git
+- Azure DevOps (Repositories and Boards)
+- Postman
+- Visual Studio
+- Visual Studio Code
+- SQL Server Management Studio
+
+Methodologies:
+- Agile (Scrum)
+- Waterfall
+
+Professional Experience
+
+Company: Integra Connect
+Role: Senior Software Engineer
+Duration: May 2021 – Present
+Location: Bengaluru, India
+
+Responsibilities and Achievements:
+- Built and maintained scalable healthcare Single Page Applications using Angular and TypeScript.
+- Designed and optimized RESTful APIs using .NET Web API.
+- Implemented secure authentication and authorization using Auth0 with Role-Based Access Control across multiple applications.
+- Developed a queue management system using Angular and Hangfire to improve background task reliability.
+- Built a custom Auth0 administration portal for managing users, roles, and organizations.
+- Worked with Jenkins-based CI/CD pipelines to support automated build and deployment processes.
+- Achieved high unit test coverage using Jasmine, Karma, Jest, and xUnit.
+- Worked extensively with SQL Server and MySQL to design schemas and optimize queries.
+- Led code reviews and mentored junior engineers.
+- Took ownership of complex features from design to production rollout.
+
+Projects
+
+- AI Powered Denial Assist: An AI-driven healthcare application that simulates payer–operations conversations to assist with claim denial resolution.
+
+Education
+
+Bachelor of Engineering in Electronics and Communication Engineering
+Maharaja Institute of Technology, Mysore
+Graduation Year: 2021
+CGPA: 8.34
+
+Certifications
+
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+- Microsoft Certified: Azure AI Fundamentals (AI-900)

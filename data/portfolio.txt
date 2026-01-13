@@ -1,0 +1,52 @@
+Portfolio Overview
+
+This portfolio belongs to Nitheesh S, a Senior Software Engineer with 4+ years of experience.
+The portfolio is built as a modern single-page application using React, TypeScript, Tailwind CSS, and Framer Motion.
+It is designed to be clean, responsive, and recruiter-friendly, with support for light and dark themes.
+
+The portfolio website includes sections for About, Skills, Experience, Projects, Education, Certifications, and Contact.
+It also features a floating AI assistant that can answer questions about Nitheesh’s background, skills, and work.
+
+AI Assistant Project
+
+The AI Assistant is a key highlight of the portfolio.
+It appears as a floating chat bubble and opens into a glassmorphism-style chat window.
+The assistant is designed to guide recruiters and visitors through the portfolio content.
+
+The assistant supports:
+- Answering questions about experience, skills, and projects
+- Intent-based routing (skills, experience, projects)
+- Retrieval-Augmented Generation using resume and portfolio text
+- Streaming responses for a real-time chat experience
+- Pluggable AI models, including local models via Ollama
+
+The assistant frontend is built using React, Tailwind CSS, and Framer Motion.
+The backend is implemented using FastAPI and is designed to be modular and extensible.
+
+AI-Powered Denial Assist
+
+AI Powered Denial Assist is a healthcare-focused AI application.
+It simulates payer–operations conversations to analyze and guide healthcare claim denial resolution.
+The project focuses on classifying denial reasons and suggesting next-best actions.
+It demonstrates domain knowledge in healthcare workflows and applied AI concepts.
+
+Enterprise Healthcare Applications
+
+Nitheesh has worked extensively on enterprise healthcare applications.
+These applications include large-scale Single Page Applications built with Angular and backed by .NET Web APIs.
+They support secure authentication and authorization using Auth0 with Role-Based Access Control.
+
+Key features of these systems include:
+- Scalable frontend architecture
+- Secure API design
+- Background job processing
+- Administrative portals for user and role management
+
+Portfolio Goals
+
+The goal of this portfolio is to demonstrate:
+- Strong frontend engineering skills
+- Practical backend integration
+- Applied AI system design
+- Clean architecture and maintainable code
+- Product-oriented thinking and user experience focus
